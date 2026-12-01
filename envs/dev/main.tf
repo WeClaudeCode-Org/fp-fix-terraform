@@ -1,6 +1,8 @@
 module "logs" {
   source = "../../modules/bucket"
   name   = "fp-fix-dev-logs"
+
+  versioning = true
 }
 
 # Planted: SSH open to the internet.
